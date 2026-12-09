@@ -1,0 +1,12 @@
+// on the profile setup page, i see start and end data,.,.., how do i see that calander,, is it because of using data as type
+
+//when i edit the profile, on the profile setup page, the old field gets nulled andthe fields which i have changes,,, only show in db, and not the fields which i have no edited.
+//add constraints on profile fields, like a person cant add an year below 1 or above 6
+// changing year to current semester
+// we do not need to make end date mandotory of the experience, keeping ongoing internships in mind
+
+// how to do this stuff of integrating all the info, by taking one of the id, such as aadhar no. and fetching all the details..like from digilocker,, so that a person do not have to add  all the stuff manually, or fetch everything from the student id card.. or the university records
+
+HOW TO DO THIS STUFF THAT IF A PERSON LOGIN FOR THE FIRST TIME, THEY WILL SEE THIS PROFILE SETUP PAGE AND AFTER THAT THEY WILL not
+
+why do we have this useState of "loading"
